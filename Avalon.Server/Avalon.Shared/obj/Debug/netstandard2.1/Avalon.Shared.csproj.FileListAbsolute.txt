@@ -1,0 +1,10 @@
+C:\Users\arthu\Documents\Github\Avalon\Avalon.Server\Avalon.Shared\bin\Debug\netstandard2.1\Avalon.Shared.deps.json
+C:\Users\arthu\Documents\Github\Avalon\Avalon.Server\Avalon.Shared\bin\Debug\netstandard2.1\Avalon.Shared.dll
+C:\Users\arthu\Documents\Github\Avalon\Avalon.Server\Avalon.Shared\bin\Debug\netstandard2.1\Avalon.Shared.pdb
+C:\Users\arthu\Documents\Github\Avalon\Avalon.Server\Avalon.Shared\obj\Debug\netstandard2.1\Avalon.Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\arthu\Documents\Github\Avalon\Avalon.Server\Avalon.Shared\obj\Debug\netstandard2.1\Avalon.Shared.AssemblyInfoInputs.cache
+C:\Users\arthu\Documents\Github\Avalon\Avalon.Server\Avalon.Shared\obj\Debug\netstandard2.1\Avalon.Shared.AssemblyInfo.cs
+C:\Users\arthu\Documents\Github\Avalon\Avalon.Server\Avalon.Shared\obj\Debug\netstandard2.1\Avalon.Shared.csproj.CoreCompileInputs.cache
+C:\Users\arthu\Documents\Github\Avalon\Avalon.Server\Avalon.Shared\obj\Debug\netstandard2.1\Avalon.Shared.sourcelink.json
+C:\Users\arthu\Documents\Github\Avalon\Avalon.Server\Avalon.Shared\obj\Debug\netstandard2.1\Avalon.Shared.dll
+C:\Users\arthu\Documents\Github\Avalon\Avalon.Server\Avalon.Shared\obj\Debug\netstandard2.1\Avalon.Shared.pdb

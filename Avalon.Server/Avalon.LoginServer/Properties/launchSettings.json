@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Avalon.LoginServer": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

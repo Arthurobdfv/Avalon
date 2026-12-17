@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="Avalon.CharServer/Avalon.CharServer.csproj" Id="026df77a-1389-4a03-8ac6-27c49fbceec2" />
+  <Project Path="Avalon.Infrastructure/Avalon.Infrastructure.csproj" Id="5c94f75e-bbc2-46ca-9ade-706de2128f65" />
+  <Project Path="Avalon.LoginServer/Avalon.LoginServer.csproj" Id="26a46394-5d80-49e8-ac2d-022352026aa3" />
+  <Project Path="Avalon.MapServer/Avalon.MapServer.csproj" Id="c27c691b-6950-4655-8b9d-2678e1368e8a" />
+  <Project Path="Avalon.Shared/Avalon.Shared.csproj" />
+  <Project Path="Avalon.TestClient/Avalon.TestClient.csproj" />
+</Solution>
