@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Avalon.MapServer": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
